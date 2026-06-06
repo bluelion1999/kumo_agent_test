@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "kumo-issue": {
+      "source": "kumo-ai/kumo-coding-agent",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/kumo-issue/SKILL.md",
+      "computedHash": "f650706fb3e8602f0a3a0fc248eaf6834192765827e1b00098c3a139400db09d"
+    },
+    "kumo-pr": {
+      "source": "kumo-ai/kumo-coding-agent",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/kumo-pr/SKILL.md",
+      "computedHash": "14fc7fbd57015aa500218cd4b3c3084243cbae1d59730208546566422763bdf3"
+    }
+  }
+}

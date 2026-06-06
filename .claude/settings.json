@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/*)",
+      "Bash(ls .venv/bin/*)",
+      "Bash(echo *)",
+      "Bash(python -m venv .venv)"
+    ]
+  }
+}
