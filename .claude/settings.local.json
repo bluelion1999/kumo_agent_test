@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:grouplens.org)",
+      "Bash(kaggle --version)",
+      "Bash(pip show *)",
+      "Bash(.venv/Scripts/pip install *)"
+    ]
+  }
+}

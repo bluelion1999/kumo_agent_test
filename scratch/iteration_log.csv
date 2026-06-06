@@ -1,0 +1,5 @@
+config,auroc
+fast / default neighbors,0.6385171238104931
+normal / default neighbors,0.7447203704646073
+best / default neighbors,0.7611190270215256
+"best / [16,16] neighbors",0.7646239377130934
